@@ -1,37 +1,35 @@
 # Zeppelin installation guide
-## Linux
-### Prerequisites
+## Prerequisites
 * Java 1.8
-* Python 3.6 with Anaconda
-### Step-by-step guide
+* Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
+## Step-by-step guide
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
-* Extract where you want
-* Add git remote to the bin/notebook folder 
+* Extract
+* Add git remote in the _notebook_ folder 
 
 `git remote add origin https://github.com/rpalovics/recsys-2017-online-learning-tutorial.git`
 
 * Pull the repository with 
 
 `git pull origin master`
-### Success verification
+## Success verification
 * Run zeppelin daemon:
 
 `bin/zeppelin-daemon.sh start`
 * Open [http://localhost:8080](http://localhost:8080)
-### Use an external library
+## Use an external library (ParameterServer implementation)
 * Download ParameterServer JAR from repository
 * In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
-* Add the following property (this allow higher parallelism): 
-
-taskmanager.numberOfTaskSlots 4
 * In the dependencies, add a path to the jar. E.g.:
 
 /home/bdaniel/IdeaProjects/flink-ps/target/scala-2.11/flink-ps_2.11-0.1.0.jar
+* Set the property _taskmanager.numberOfTaskSlots_ to 4 (this allows higher parallelism)
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
 
 
-
-## Windows
-### Prerequisites
-### Step-by-step guide
-### Success verification
+## Spark on Windows
+* Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
+* Create folder C:/hadoop/bin and copy _winutils.exe_ here
+* Create HADOOP_HOME system environment variable and set it to C:/hadoop
+* In Zeppelin in the upper left corner click on your user name (anonymous), then Interpreter. Search for _spark_ and _edit_ the Spark interpreter
+* Set the property _zeppelin.spark.useHiveContext_ to false
