@@ -4,7 +4,9 @@
 * Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
 ## Step-by-step guide
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
-* Extract
+* Extract 
+* Start Zeppelin with 
+`bin/zeppelin-daemon.sh start`
 * Add git remote in the _notebook_ folder 
 
 `git remote add origin https://github.com/rpalovics/recsys-2017-online-learning-tutorial.git`
@@ -17,6 +19,7 @@
 
 `bin/zeppelin-daemon.sh start`
 * Open [http://localhost:8080](http://localhost:8080)
+* Reload notebooks  
 ## Use an external library (ParameterServer implementation)
 * Download ParameterServer JAR from repository
 * In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
