@@ -6,6 +6,7 @@
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
 * Start Zeppelin with 
+
 `bin/zeppelin-daemon.sh start`
 * Add git remote in the _notebook_ folder 
 
