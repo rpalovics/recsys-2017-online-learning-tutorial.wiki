@@ -16,9 +16,6 @@
 
 `git pull origin master`
 ## Success verification
-* Run zeppelin daemon:
-
-`bin/zeppelin-daemon.sh start`
 * Open [http://localhost:8080](http://localhost:8080)
 * Reload notebooks  
 ## Use an external library (ParameterServer implementation)
