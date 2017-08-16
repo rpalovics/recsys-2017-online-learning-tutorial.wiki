@@ -1,8 +1,7 @@
-# Zeppelin installation guide
-## Prerequisites
+# Prerequisites
 * Java 1.8
 * Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
-## Step-by-step guide
+# Step-by-step guide
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
 * Start Zeppelin with 
@@ -15,11 +14,11 @@
 * Pull the repository with 
 
 `git pull origin master`
-## Success verification
+# Success verification
 * Open [http://localhost:8080](http://localhost:8080)
 * Reload notebooks  
-## Use an external library (ParameterServer implementation)
-* Download ParameterServer JAR from repository
+# Use an external library (ParameterServer implementation)
+* Download ParameterServer JAR from [here](http://info.ilab.sztaki.hu/~bdaniel/)
 * In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
 * In the dependencies, add a path to the jar. E.g.:
 
@@ -28,7 +27,7 @@
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
 
 
-## Spark on Windows
+# Spark on Windows
 * Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
 * Create folder C:/hadoop/bin and copy _winutils.exe_ here
 * Create HADOOP_HOME system environment variable and set it to C:/hadoop
