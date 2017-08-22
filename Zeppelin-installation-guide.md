@@ -3,8 +3,9 @@
 * Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
 
 <p align="center">
-  <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" width=w00 alt="alpenglow"/>
+  <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" width=200 alt="alpenglow"/>
 </p>
+
 # Installing Zeppelin and adding the tutorial notebooks
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
