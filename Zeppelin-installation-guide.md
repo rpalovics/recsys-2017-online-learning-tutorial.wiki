@@ -1,6 +1,6 @@
 # Prerequisites
 * Java 1.8
-* Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
+* Python 3.6 with Anaconda
 
 <p align="center">
   <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" height=100 alt="zeppelin"/>
@@ -34,7 +34,7 @@
   <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=100 alt="flink"/>
 </p>
 
-# Flink Parameter Server implementation
+# Add Parameter Server implementation as external JAR for Flink interpreter
 
 * Download ParameterServer JAR from [here](http://info.ilab.sztaki.hu/~bdaniel/)
 * In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
@@ -43,7 +43,6 @@
 /home/bdaniel/IdeaProjects/flink-ps/target/scala-2.11/flink-ps_2.11-0.1.0.jar
 * Set the property _taskmanager.numberOfTaskSlots_ to 4 (this allows higher parallelism)
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
-
 
 # Spark on Windows
 * Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
