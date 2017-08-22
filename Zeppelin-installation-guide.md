@@ -3,7 +3,7 @@
 * Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
 
 <p align="center">
-  <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" width=200 alt="alpenglow"/>
+  <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" height=200 alt="zeppelin"/>
 </p>
 
 # Installing Zeppelin and adding the tutorial notebooks
@@ -25,14 +25,13 @@
 * Reload notebooks  
 
 <p align="center">
-  <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png" width=200 alt="alpenglow"/>
+  <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png" height=200 alt="alpenglow"/>
 </p>
 
 # Alpenglow installation
 
 <p align="center">
-  <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png
-?raw=true" width=200 alt="alpenglow"/>
+  <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=200 alt="flink"/>
 </p>
 
 # Flink Parameter Server implementation
