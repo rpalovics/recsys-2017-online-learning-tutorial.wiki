@@ -25,7 +25,7 @@
 * Reload notebooks  
 
 <p align="center">
-  <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png?raw=true" width=200 alt="alpenglow"/>
+  <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png" width=200 alt="alpenglow"/>
 </p>
 
 # Alpenglow installation
