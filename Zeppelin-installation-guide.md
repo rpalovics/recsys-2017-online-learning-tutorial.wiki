@@ -19,6 +19,7 @@
 * Pull the repository with 
 
 `git pull origin master`
+
 ### Success verification
 * Open [http://localhost:8080](http://localhost:8080)
 * Reload notebooks  
@@ -26,8 +27,13 @@
 <p align="center">
   <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png?raw=true" width=200 alt="alpenglow"/>
 </p>
+
 # Alpenglow installation
 
+<p align="center">
+  <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png
+?raw=true" width=200 alt="alpenglow"/>
+</p>
 
 # Flink Parameter Server implementation
 
