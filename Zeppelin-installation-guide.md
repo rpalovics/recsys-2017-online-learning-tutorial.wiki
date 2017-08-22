@@ -2,7 +2,7 @@
 * Java 1.8
 * Python 3.6 with Anaconda as default Python interpreter (overwrite PATH environment variable)
 
-# Step-by-step guide
+# Installing Zeppelin and adding the tutorial notebooks
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
 * Start Zeppelin with 
