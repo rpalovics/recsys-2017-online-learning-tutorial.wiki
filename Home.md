@@ -1,4 +1,5 @@
-Welcome to the recsys-2017-online-learning-tutorial wiki!
+## Welcome to the recsys-2017-online-learning-tutorial wiki!
+
 
 First you have to install the Zeppelin notebook: [Zeppelin setup](https://github.com/rpalovics/recsys-2017-online-learning-tutorial/wiki/Zeppelin-installation-guide)
 
