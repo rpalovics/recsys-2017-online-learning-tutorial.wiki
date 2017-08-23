@@ -9,32 +9,14 @@
 # Installing Zeppelin and adding the tutorial notebooks
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
-* Start Zeppelin with 
+* Start Zeppelin with `bin/zeppelin-daemon.sh start`
+* Add git remote in the _notebook_ folder `git remote add origin https://github.com/rpalovics/recsys-2017-online-learning-tutorial.git`
 
-`bin/zeppelin-daemon.sh start`
-* Add git remote in the _notebook_ folder 
-
-`git remote add origin https://github.com/rpalovics/recsys-2017-online-learning-tutorial.git`
-
-* Pull the repository with 
-
-`git pull origin master`
+* Pull the repository with `git pull origin master`
 
 ### Success verification
 * Open [http://localhost:8080](http://localhost:8080)
 * Reload notebooks  
-
-<p align="center">
-  <img src="https://github.com/rpalovics/Alpenglow/blob/master/misc/alpenglow.png" height=100 alt="alpenglow"/>
-</p>
-
-# Alpenglow installation
-
-* Ensure that conda is installed
-* Create a new conda environment: `conda create -n alpenglow-env python=3.5`
-* Activate it: `source activate alpenglow-env`
-* Install neccessary packages: `conda install -c conda-forge alpenglow pyarrow matplotlib`
-* To use this environment in a Zeppelin notebook, (re)start the zeppelin notebook in a shell with the environment already activated
 
 <p align="center">
   <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=100 alt="flink"/>
