@@ -1,0 +1,2 @@
+* [Zeppelin installation guide](https://github.com/rpalovics/recsys-2017-online-learning-tutorial/wiki/Zeppelin-installation-guide)
+* [Alpenglow installation guide](https://github.com/rpalovics/recsys-2017-online-learning-tutorial/wiki/Alpenglow-installation-guide)
