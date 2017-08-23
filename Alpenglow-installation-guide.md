@@ -4,7 +4,7 @@
 
 # Alpenglow installation
 
-* Ensure that conda is installed
+* Install [Anaconda 3.6](https://www.continuum.io/downloads)
 * Create a new conda environment: `conda create -n alpenglow-env python=3.5`
 * Activate it: Linux: `source activate alpenglow-env` Windows: `activate alpenglow-env`
 * Install neccessary packages: `conda install -c conda-forge alpenglow pyarrow matplotlib`
