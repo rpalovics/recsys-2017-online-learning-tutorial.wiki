@@ -1,6 +1,6 @@
 # Prerequisites
 * Java 1.8
-* Python 3.6 with Anaconda
+* Git
 
 <p align="center">
   <img src="https://zeppelin.apache.org/assets/themes/zeppelin/img/zeppelin_classic_logo.png" height=100 alt="zeppelin"/>
