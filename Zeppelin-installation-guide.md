@@ -30,6 +30,12 @@
 
 # Alpenglow installation
 
+* Ensure that conda is installed
+* Create a new conda environment: `conda create -n alpenglow-env python=3.5`
+* Activate it: `source activate alpenglow-env`
+* Install neccessary packages: `conda install -c conda-forge alpenglow pyarrow matplotlib`
+* To use this environment in a Zeppelin notebook, (re)start the zeppelin notebook in a shell with the environment already activated
+
 <p align="center">
   <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=100 alt="flink"/>
 </p>
