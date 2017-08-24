@@ -9,7 +9,7 @@
 # Installing Zeppelin and adding the tutorial notebooks
 * Download Zeppelin 0.7.2 from [download_page](http://www.apache.org/dyn/closer.cgi/zeppelin/zeppelin-0.7.2/zeppelin-0.7.2-bin-all.tgz)
 * Extract 
-* Start Zeppelin with `bin/zeppelin-daemon.sh start`
+* Start Zeppelin with: Linux: `bin/zeppelin-daemon.sh start`, Windows: `zeppelin.cmd` (in bin folder with cmd)
 * Add git remote in the _notebook_ folder `git remote add origin https://github.com/rpalovics/recsys-2017-online-learning-tutorial.git`
 
 * Pull the repository with `git pull origin master`
@@ -17,6 +17,7 @@
 ### Success verification
 * Open [http://localhost:8080](http://localhost:8080)
 * Reload notebooks  
+* Stop Zeppelin with CTRL + C
 
 <p align="center">
   <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=100 alt="flink"/>
