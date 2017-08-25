@@ -12,4 +12,4 @@
 `conda install -c conda-forge alpenglow pyarrow matplotlib`
 
 `conda install -c anaconda seaborn `
-* To use this environment in a Zeppelin notebook, (re)start the zeppelin notebook in a shell with the environment already activated
+* To use this environment in a Zeppelin notebook, (re)start the zeppelin daemon in a shell with the environment already activated
