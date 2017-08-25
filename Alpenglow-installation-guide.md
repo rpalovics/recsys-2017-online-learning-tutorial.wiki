@@ -9,7 +9,7 @@
 * Activate it: Linux: `source activate alpenglow-env` Windows: `activate alpenglow-env`
 * Install neccessary packages:
 
-`conda install -c conda-forge alpenglow pyarrow matplotlib`
+`conda install -c conda-forge alpenglow pyarrow matplotlib seaborn`
 
 `conda install -c anaconda seaborn `
 * To use this environment in a Zeppelin notebook, (re)start the zeppelin notebook in a shell with the environment already activated
