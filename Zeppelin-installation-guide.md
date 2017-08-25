@@ -25,11 +25,10 @@
 
 # Add Parameter Server implementation as external JAR for Flink interpreter
 
-* Download ParameterServer JAR from [here](http://info.ilab.sztaki.hu/~bdaniel/)
 * In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
-* In the dependencies, add a path to the jar. E.g.:
+* In the dependencies, add this path to the jar:
 
-/home/bdaniel/IdeaProjects/flink-ps/target/scala-2.11/flink-ps_2.11-0.1.0.jar
+notebook/dep/flink-ps_2.11-0.1.0.jar
 * Set the property _taskmanager.numberOfTaskSlots_ to 4 (this allows higher parallelism)
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
 
