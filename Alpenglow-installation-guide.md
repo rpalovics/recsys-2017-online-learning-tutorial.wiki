@@ -12,4 +12,5 @@
 * Install neccessary packages:
   * `conda install -c conda-forge alpenglow pyarrow matplotlib`
   * `conda install -c anaconda seaborn `
-* **To use this environment in a Zeppelin notebook, (re) start the zeppelin daemon in a shell with the environment already activated!**
+
+* **Next, you will need to [install Zeppelin](https://github.com/rpalovics/recsys-2017-online-learning-tutorial/wiki/Zeppelin-installation-guide). Make sure you start Zeppelin from the shell where you activated the conda environment!**
