@@ -16,8 +16,7 @@
 
 ### Success verification
 * Open [http://localhost:8080](http://localhost:8080)
-* Reload notebooks  
-* Stop Zeppelin with CTRL + C
+* Reload notebooks (refresh icon to the right of "Notebook" in the left column)
 
 <p align="center">
   <img src="http://hsto.org/files/b50/94b/39c/b5094b39c19a4d4d8ad532225e67a91f.png" height=100 alt="flink"/>
@@ -25,7 +24,7 @@
 
 # Add Parameter Server implementation as external JAR for Flink interpreter
 
-* In the upper left corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
+* In the upper right corner click on your user name (anonymous), then Interpreter. Search for _flink_ and _edit_ the Flink interpreter.
 * In the dependencies, add this path to the jar:
 
 notebook/dep/flink-ps_2.11-0.1.0.jar
