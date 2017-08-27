@@ -39,7 +39,7 @@ When you open a notebook for the first time, you may be greeted with the followi
 
 Zeppelin support a number of interpreters, you have to choose the appropriate *default* one for each notebook. Do this by dragging the name of the interpreter to the top and clicking *save*. The appropriate default interpreters are:
 1. **Python** for the *Alpenglow* (1st) and for the *Batch comparison* (2nd) notebooks
-2. **Scala** for the *Flink batch and online training* (3rd) notebook
+2. **Flink** for the *Flink batch and online training* (3rd) notebook
 
 # Spark on Windows
 * Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
