@@ -30,7 +30,7 @@
 notebook/dep/flink-ps_2.11-0.1.0.jar
 * Set the property _taskmanager.numberOfTaskSlots_ to 4 (this allows higher parallelism)
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
-* Mac or Linux: you are done! Go and [download the dataset](https://github.com/rpalovics/recsys-2017-online-learning-tutorial#dataset)
+* Mac or Linux: after reading the next section, you are done! Go and [download the dataset](https://github.com/rpalovics/recsys-2017-online-learning-tutorial#dataset). Windows: after reading the next section, continue to reading the last one on this page: *Spark on Windows*
 
 # Selecting interpreters
 When you open a notebook for the first time, you may be greeted with the following box:
