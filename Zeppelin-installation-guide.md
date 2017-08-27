@@ -32,6 +32,15 @@ notebook/dep/flink-ps_2.11-0.1.0.jar
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
 * Mac or Linux: you are done! Go and [download the dataset](https://github.com/rpalovics/recsys-2017-online-learning-tutorial#dataset)
 
+# Selecting kernels
+When you open a notebook for the first time, you may be greeted with the following box:
+
+![kernels](https://raw.githubusercontent.com/rpalovics/recsys-2017-online-learning-tutorial/master/figs/kernels.png)
+
+Zeppelin support a number of kernels, you have to choose the appropriate *default* one for each notebook. Do this by dragging the name of the kernel to the top and clicking *save*. The appropriate default kernels are:
+1. **Python** for the *Alpenglow* (1st) and for the *Batch comparison* (2nd) notebooks
+2. **Scala** for the *Flink batch and online training* (3rd) notebook
+
 # Spark on Windows
 * Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
 * Create folder C:/hadoop/bin and copy _winutils.exe_ here
