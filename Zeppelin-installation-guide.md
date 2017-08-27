@@ -30,6 +30,7 @@
 notebook/dep/flink-ps_2.11-0.1.0.jar
 * Set the property _taskmanager.numberOfTaskSlots_ to 4 (this allows higher parallelism)
 * Hit the _'+'_ at the end of the new lines and then _save_ in the bottom left corner
+* Mac or Linux: you are done! Go and [download the dataset](https://github.com/rpalovics/recsys-2017-online-learning-tutorial#dataset)
 
 # Spark on Windows
 * Download _winutils.exe_ from [here](https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe)
